@@ -5,7 +5,7 @@ msal==1.37.0
 requests==2.34.2
 
 # Azure Functions for Python
-azure-functions==1.18.0
+azure-functions==2.2.0
 
 # Optional: For enhanced timezone handling
-pytz==2024.2
+pytz==2026.3.post1
