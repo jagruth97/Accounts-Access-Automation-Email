@@ -1,0 +1,214 @@
+{
+  "divisions": {
+    "Cloud": {
+      "icon": "☁️",
+      "name": "Cloud Department",
+      "applications": [
+        {
+          "name": "1-week Admin/sudo Access",
+          "description": "Temporary elevated access for initial setup - Valid for 1 week",
+          "access_method": "Auto-provisioned"
+        },
+        {
+          "name": "Atlassian Jira & Confluence",
+          "description": "Project tracking and documentation - Follow invite emails - Access via SSO",
+          "access_method": "SSO"
+        },
+        {
+          "name": "Github",
+          "description": "Create your Github account and raise an SD+ ticket for Github access. Your Github username format: “FirstName with LastName first alphabet-nd” Ex: Chethang-nd is the GitHub user name for Chethan Gangaraju user",
+          "access_method": "Self-service + Ticket",
+          "url": "https://itservicedesk.netradyne.com/app/itdesk/ui/requests/add?reqTemplate=155142000037635332"
+        },
+        {
+          "name": "Smartsheet",
+          "description": "Collaborative work management - Check email for invite",
+          "access_method": "Invite email"
+        },
+        {
+          "name": "AWS",
+          "description": "Cloud infrastructure access - Access via SSO",
+          "access_method": "SSO"
+        },
+        {
+          "name": "Cisco Anyconnect VPN",
+          "description": "Already included in Self Service+ Portal (SSP) - Secure network access",
+          "access_method": "SSO"
+        },
+        {
+          "name": "Mixpanel",
+          "description": "Product analytics platform - Access via Invite email",
+          "access_method": "Invite email"
+        },
+        {
+          "name": "DataDog",
+          "description": "Monitoring and observability platform - Check email for invite - Access via SSO",
+          "access_method": "SSO"
+        },
+        {
+          "name": "Sentry",
+          "description": "Error tracking and monitoring - Check email for invite - Access via SSO",
+          "access_method": "SSO"
+        }
+      ]
+    },
+    "Device": {
+      "icon": "💻",
+      "name": "Device Department",
+      "applications": [
+        {
+          "name": "1-week Admin/sudo Access",
+          "description": "Temporary elevated access for initial setup - Valid for 1 week",
+          "access_method": "Auto-provisioned"
+        },
+        {
+          "name": "Atlassian Jira & Confluence",
+          "description": "Project tracking and documentation - Follow invite emails",
+          "access_method": "SSO"
+        },
+        {
+          "name": "Github",
+          "description": "Create your Github account and raise an SD+ ticket for Github access. Your Github username format: Set username of GitHub account in “FirstName with LastName first alphabet-nd” format. Ex: Chethang-nd is the GitHub user name for Chethan Gangaraju user",
+          "access_method": "Self-service + Ticket",
+          "url": "https://itservicedesk.netradyne.com/app/itdesk/ui/requests/add?reqTemplate=155142000037635332"
+        },
+        {
+          "name": "AWS",
+          "description": "Cloud infrastructure access - Access via SSO",
+          "access_method": "SSO"
+        },
+        {
+          "name": "Cisco Anyconnect VPN",
+          "description": "Already included in Self Service+ Portal (SSP) - Secure network access",
+          "access_method": "SSO"
+        }
+      ]
+    },
+    "Analytics": {
+      "icon": "📊",
+      "name": "Analytics Department",
+      "applications": [
+        {
+          "name": "1-week Admin/sudo Access",
+          "description": "Temporary elevated access for initial setup - Valid for 1 week",
+          "access_method": "Auto-provisioned"
+        },
+        {
+          "name": "Github",
+          "description": "Create your Github account and raise an SD+ ticket for Github access. Your Github username format: “FirstName with LastName first alphabet-nd” Ex: Chethang-nd is the GitHub user name for Chethan Gangaraju user",
+          "access_method": "Self-service + Ticket",
+          "url": "https://itservicedesk.netradyne.com/app/itdesk/ui/requests/add?reqTemplate=155142000037635332"
+        },
+        {
+          "name": "Atlassian Jira & Confluence",
+          "description": "Project tracking and documentation - Follow invite emails",
+          "access_method": "SSO"
+        },
+        {
+          "name": "AWS",
+          "description": "Cloud infrastructure access - Access via SSO",
+          "access_method": "SSO"
+        },
+        {
+          "name": "Cisco Anyconnect VPN",
+          "description": "Already included in Self Service+ Portal (SSP) - Secure network access",
+          "access_method": "SSO"
+        }
+      ]
+    },
+    "Customer Support": {
+      "icon": "🎧",
+      "name": "Customer Success/ Support Team",
+      "applications": [
+        {
+          "name": "Atlassian Jira",
+          "description": "Ticket management and tracking - Follow invite emails",
+          "access_method": "SSO"
+        },
+        {
+          "name": "Salesforce",
+          "description": "CRM platform - Access via Invite email",
+          "access_method": "Invite email"
+        },
+        {
+          "name": "Gainsight",
+          "description": "Customer success platform - Check email for invite",
+          "access_method": "Invite email"
+        }
+      ]
+    },
+    "Sales": {
+      "icon": "💼",
+      "name": "Sales Team",
+      "applications": [
+        {
+          "name": "Sales-Specific Apps",
+          "description": "Sales-specific applications will be communicated by your manager",
+          "access_method": "Manager/IT"
+        }
+      ]
+    },
+    "Marketing": {
+      "icon": "📢",
+      "name": "Marketing Team",
+      "applications": [
+        {
+          "name": "Marketing-Specific Apps",
+          "description": "Marketing-specific applications will be communicated by your manager",
+          "access_method": "Manager/IT"
+        }
+      ]
+    },
+    "HR": {
+      "icon": "👥",
+      "name": "HR Team",
+      "applications": [
+        {
+          "name": "Standard Apps Only",
+          "description": "You have access to all standard company applications.",
+          "access_method": "Standard"
+        },
+        {
+          "name": "Need a Team-Specific Tool?",
+          "description": "If there is any specific tool used by your team, kindly raise an SD+ ticket using this link 🎫",
+          "access_method": "SD+ Ticket",
+          "url": "https://itservicedesk.netradyne.com/app/itdesk/ui/requests/add?reqTemplate=155142000037635332"
+        }
+      ]
+    },
+    "Finance": {
+      "icon": "💰",
+      "name": "Finance Team",
+      "applications": [
+        {
+          "name": "Netsuite",
+          "description": "Accounting and finance management system - Access via SSO",
+          "access_method": "Invite email"
+        },
+        {
+          "name": "Need Another Tool?",
+          "description": "If there is any specific tool used by your team, kindly raise an SD+ ticket using this link 🎫",
+          "access_method": "SD+ Ticket",
+          "url": "https://itservicedesk.netradyne.com/app/itdesk/ui/requests/add?reqTemplate=155142000037635332"
+        }
+      ]
+    },
+    "Default": {
+      "icon": "🏢",
+      "name": "Your Team",
+      "applications": [
+        {
+          "name": "Standard Apps Only",
+          "description": "You have access to all standard company applications.",
+          "access_method": "Standard"
+        },
+        {
+          "name": "Need a Team-Specific Tool?",
+          "description": "If there is any specific tool used by your team, kindly raise an SD+ ticket using this link 🎫",
+          "access_method": "SD+ Ticket",
+          "url": "https://itservicedesk.netradyne.com/app/itdesk/ui/requests/add?reqTemplate=155142000037635332"
+        }
+      ]
+    }
+  }
+}

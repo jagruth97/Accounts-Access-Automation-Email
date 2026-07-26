@@ -1,0 +1,7 @@
+.venv
+config.json
+*.json.local
+tap_audit.json
+__pycache__
+*.pyc
+.env

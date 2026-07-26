@@ -1,0 +1,52 @@
+{
+  "_comment": "Rename this file to config.json and fill in your values",
+  "_testing_phase": "For initial testing, only admin_email is used. Add IT/HR emails after validation.",
+  
+  "tenant_id": "your-tenant-id-here",
+  "client_id": "your-app-registration-client-id",
+  "client_secret": "your-client-secret-here",
+  
+  "company_name": "Netradyne",
+  "sender_email": "it-automation-service@netradyne.com",
+  
+  "it_team_email": "",
+  "ind_hr": "",
+  "us_hr": "",
+  "uk_hr": "",
+  "admin_email": "jagruth.paramesh@netradyne.com",
+  
+  "email_subject": "Welcome to {company_name} - First Login Instructions",
+  "email_template_path": "email_template_enhanced.html",
+  
+  "login_url": "https://login.microsoftonline.com",
+  
+  "personal_email_attribute": "otherMails",
+  
+  "timezone_offset_hours": 5.5,
+  "timezone_name": "IST",
+  
+  "audit_log_path": "tap_audit.json",
+  
+  "_required_graph_permissions": [
+    "User.Read.All",
+    "UserAuthenticationMethod.ReadWrite.All",
+    "Mail.Send"
+  ],
+  
+  "_production_readiness": {
+    "after_testing_add": {
+      "it_team_email": "it@netradyne.com",
+      "hr_team_email": "hr@netradyne.com"
+    }
+  },
+  
+  "_setup_notes": {
+    "1": "Ask senior to create App Registration in Azure AD",
+    "2": "Request ONLY these 3 permissions (no others needed)",
+    "3": "Sender: it-automation-service@netradyne.com (already has 365 Business license)",
+    "4": "Grant SendAs permission to the app for sender_email",
+    "5": "Test locally first, then push to Azure after validation",
+    "6": "Add IT/HR emails to config after successful testing"
+  }
+}
+

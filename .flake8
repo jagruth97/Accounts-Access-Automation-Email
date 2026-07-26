@@ -1,0 +1,29 @@
+[flake8]
+max-line-length = 160
+# E203: whitespace before ':'       — conflicts with black
+# W503: line break before binary op  — conflicts with black
+# E501: line too long                — many log/HTML strings exceed 160 chars by design
+# W293: whitespace on blank line     — false positives inside indented HTML email templates
+# F541: f-string missing placeholder — stylistic; used for consistency with sibling f-strings
+extend-ignore =
+    E203,
+    W503,
+    E501,
+    W293,
+    F541
+exclude =
+    .git,
+    .venv,
+    __pycache__,
+    .python_packages,
+    build,
+    dist,
+    *.egg-info
+per-file-ignores =
+    # Azure Functions entry points intentionally sys.path.append before local imports
+    Day2Email_*/__init__.py:E402
+    WarmUp_*/__init__.py:E402
+    ManualTrigger_*/__init__.py:E402
+    # Standalone local test scripts also sys.path.append before local imports
+    test_day1_day2_flow.py:E402
+    test_day2_email.py:E402

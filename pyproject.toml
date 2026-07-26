@@ -1,0 +1,23 @@
+[tool.black]
+line-length = 160
+target-version = ["py311"]
+extend-exclude = '''
+/(
+    \.venv
+  | __pycache__
+  | \.python_packages
+)/
+'''
+
+[tool.isort]
+profile = "black"
+line_length = 160
+skip = [".venv", "__pycache__", ".python_packages"]
+
+[tool.bandit]
+exclude_dirs = [".venv", "__pycache__", ".python_packages", "tests"]
+skips = ["B101"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]

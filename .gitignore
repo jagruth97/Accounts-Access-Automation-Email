@@ -1,0 +1,51 @@
+# ── Secrets & local config ────────────────────────────────────────────────────
+config.json
+local.settings.json
+*.env
+.env
+*.sh
+
+# ── Logs & audit trails ───────────────────────────────────────────────────────
+*.log
+tap_audit.json
+
+# ── Azure Functions runtime ───────────────────────────────────────────────────
+.venv/
+.python_packages/
+__blobstorage__/
+__queuestorage__/
+__azurite_db*__/
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ── IDE & OS ──────────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ── Test artefacts ────────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.mypy_cache/
+
+# ── Temp files ────────────────────────────────────────────────────────────────
+*.tmp
+*.bak
+*.backup
+
+# ── OneDrive sync conflict copies ─────────────────────────────────────────────
+*-NDIN-*
